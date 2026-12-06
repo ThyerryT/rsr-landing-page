@@ -39,4 +39,4 @@ Não fazem parte: cadastro e login, banco de dados, pagamento on-line, reserva a
 
 ## Autoria
 
-Projeto acadêmico da UNINASSAU, curso de Análise e Desenvolvimento de Sistemas (ADS 2026.2). Documento de Visão elaborado por Thyerry Tales.
+Projeto acadêmico da UNINASSAU, curso de Análise e Desenvolvimento de Sistemas (ADS 2026.2). Elaborado por Thyerry Tales.
